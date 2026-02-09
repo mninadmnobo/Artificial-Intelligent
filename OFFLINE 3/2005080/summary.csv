@@ -1,0 +1,1009 @@
+File Name,Number of Cities,Constructive Heuristic,Perturbative Heuristic,Semi-Greedy Degree,Initial Distance,Optimized Distance
+berlin52,52,Nearest Neighbour Heuristic,2-opt,1,8980.92,8060.65
+berlin52,52,Nearest Neighbour Heuristic,2.5-opt,1,8980.92,7944.50
+berlin52,52,Nearest Neighbour Heuristic,Node Shift,1,8980.92,8320.34
+berlin52,52,Nearest Neighbour Heuristic,Node Swap,1,8980.92,8667.84
+berlin52,52,Nearest Neighbour Heuristic,2-opt,3,16448.90,8282.15
+berlin52,52,Nearest Neighbour Heuristic,2.5-opt,3,16448.90,8014.17
+berlin52,52,Nearest Neighbour Heuristic,Node Shift,3,16448.90,9116.83
+berlin52,52,Nearest Neighbour Heuristic,Node Swap,3,16448.90,10690.50
+berlin52,52,Nearest Neighbour Heuristic,2-opt,5,18031.20,8502.29
+berlin52,52,Nearest Neighbour Heuristic,2.5-opt,5,18031.20,8044.82
+berlin52,52,Nearest Neighbour Heuristic,Node Shift,5,18031.20,8261.39
+berlin52,52,Nearest Neighbour Heuristic,Node Swap,5,18031.20,10544.08
+berlin52,52,Nearest Insertion,2-opt,1,9004.92,8517.35
+berlin52,52,Nearest Insertion,2.5-opt,1,9004.92,8123.63
+berlin52,52,Nearest Insertion,Node Shift,1,9004.92,8353.49
+berlin52,52,Nearest Insertion,Node Swap,1,9004.92,8954.83
+berlin52,52,Nearest Insertion,2-opt,3,9086.80,8771.09
+berlin52,52,Nearest Insertion,2.5-opt,3,9086.80,8401.93
+berlin52,52,Nearest Insertion,Node Shift,3,9086.80,8357.83
+berlin52,52,Nearest Insertion,Node Swap,3,9086.80,9036.71
+berlin52,52,Nearest Insertion,2-opt,5,8574.13,8365.23
+berlin52,52,Nearest Insertion,2.5-opt,5,8574.13,8105.58
+berlin52,52,Nearest Insertion,Node Shift,5,8574.13,8105.58
+berlin52,52,Nearest Insertion,Node Swap,5,8574.13,8518.02
+berlin52,52,Cheapest Insertion,2-opt,1,9014.89,8545.14
+berlin52,52,Cheapest Insertion,2.5-opt,1,9014.89,8231.11
+berlin52,52,Cheapest Insertion,Node Shift,1,9014.89,8400.46
+berlin52,52,Cheapest Insertion,Node Swap,1,9014.89,8889.92
+berlin52,52,Cheapest Insertion,2-opt,3,8530.36,8234.72
+berlin52,52,Cheapest Insertion,2.5-opt,3,8530.36,7962.15
+berlin52,52,Cheapest Insertion,Node Shift,3,8530.36,8212.35
+berlin52,52,Cheapest Insertion,Node Swap,3,8530.36,8408.62
+berlin52,52,Cheapest Insertion,2-opt,5,9324.51,8716.47
+berlin52,52,Cheapest Insertion,2.5-opt,5,9324.51,8519.19
+berlin52,52,Cheapest Insertion,Node Shift,5,9324.51,8576.08
+berlin52,52,Cheapest Insertion,Node Swap,5,9324.51,8975.92
+berlin52,52,Farthest Insertion,2-opt,1,8262.01,8220.83
+berlin52,52,Farthest Insertion,2.5-opt,1,8262.01,7992.53
+berlin52,52,Farthest Insertion,Node Shift,1,8262.01,7992.53
+berlin52,52,Farthest Insertion,Node Swap,1,8262.01,8250.63
+berlin52,52,Farthest Insertion,2-opt,3,7544.37,7544.37
+berlin52,52,Farthest Insertion,2.5-opt,3,7544.37,7544.37
+berlin52,52,Farthest Insertion,Node Shift,3,7544.37,7544.37
+berlin52,52,Farthest Insertion,Node Swap,3,7544.37,7544.37
+berlin52,52,Farthest Insertion,2-opt,5,7679.15,7679.15
+berlin52,52,Farthest Insertion,2.5-opt,5,7679.15,7544.37
+berlin52,52,Farthest Insertion,Node Shift,5,7679.15,7544.37
+berlin52,52,Farthest Insertion,Node Swap,5,7679.15,7679.15
+eil51,51,Nearest Neighbour Heuristic,2-opt,1,513.61,446.08
+eil51,51,Nearest Neighbour Heuristic,2.5-opt,1,513.61,438.93
+eil51,51,Nearest Neighbour Heuristic,Node Shift,1,513.61,448.58
+eil51,51,Nearest Neighbour Heuristic,Node Swap,1,513.61,478.87
+eil51,51,Nearest Neighbour Heuristic,2-opt,3,727.62,454.03
+eil51,51,Nearest Neighbour Heuristic,2.5-opt,3,727.62,445.01
+eil51,51,Nearest Neighbour Heuristic,Node Shift,3,727.62,521.47
+eil51,51,Nearest Neighbour Heuristic,Node Swap,3,727.62,540.40
+eil51,51,Nearest Neighbour Heuristic,2-opt,5,883.03,444.75
+eil51,51,Nearest Neighbour Heuristic,2.5-opt,5,883.03,440.38
+eil51,51,Nearest Neighbour Heuristic,Node Shift,5,883.03,486.18
+eil51,51,Nearest Neighbour Heuristic,Node Swap,5,883.03,565.53
+eil51,51,Nearest Insertion,2-opt,1,490.63,466.59
+eil51,51,Nearest Insertion,2.5-opt,1,490.63,458.40
+eil51,51,Nearest Insertion,Node Shift,1,490.63,458.40
+eil51,51,Nearest Insertion,Node Swap,1,490.63,479.48
+eil51,51,Nearest Insertion,2-opt,3,498.49,483.00
+eil51,51,Nearest Insertion,2.5-opt,3,498.49,457.81
+eil51,51,Nearest Insertion,Node Shift,3,498.49,457.81
+eil51,51,Nearest Insertion,Node Swap,3,498.49,482.58
+eil51,51,Nearest Insertion,2-opt,5,498.05,450.54
+eil51,51,Nearest Insertion,2.5-opt,5,498.05,441.39
+eil51,51,Nearest Insertion,Node Shift,5,498.05,458.76
+eil51,51,Nearest Insertion,Node Swap,5,498.05,488.55
+eil51,51,Cheapest Insertion,2-opt,1,501.63,463.20
+eil51,51,Cheapest Insertion,2.5-opt,1,501.63,452.02
+eil51,51,Cheapest Insertion,Node Shift,1,501.63,456.11
+eil51,51,Cheapest Insertion,Node Swap,1,501.63,485.63
+eil51,51,Cheapest Insertion,2-opt,3,499.42,461.55
+eil51,51,Cheapest Insertion,2.5-opt,3,499.42,455.53
+eil51,51,Cheapest Insertion,Node Shift,3,499.42,454.94
+eil51,51,Cheapest Insertion,Node Swap,3,499.42,480.91
+eil51,51,Cheapest Insertion,2-opt,5,476.06,448.87
+eil51,51,Cheapest Insertion,2.5-opt,5,476.06,437.86
+eil51,51,Cheapest Insertion,Node Shift,5,476.06,452.86
+eil51,51,Cheapest Insertion,Node Swap,5,476.06,468.31
+eil51,51,Farthest Insertion,2-opt,1,467.23,454.96
+eil51,51,Farthest Insertion,2.5-opt,1,467.23,440.30
+eil51,51,Farthest Insertion,Node Shift,1,467.23,440.30
+eil51,51,Farthest Insertion,Node Swap,1,467.23,454.96
+eil51,51,Farthest Insertion,2-opt,3,480.19,452.49
+eil51,51,Farthest Insertion,2.5-opt,3,480.19,437.27
+eil51,51,Farthest Insertion,Node Shift,3,480.19,443.55
+eil51,51,Farthest Insertion,Node Swap,3,480.19,471.68
+eil51,51,Farthest Insertion,2-opt,5,461.07,453.81
+eil51,51,Farthest Insertion,2.5-opt,5,461.07,441.89
+eil51,51,Farthest Insertion,Node Shift,5,461.07,441.89
+eil51,51,Farthest Insertion,Node Swap,5,461.07,453.81
+pr76,76,Nearest Neighbour Heuristic,2-opt,1,153461.92,115781.30
+pr76,76,Nearest Neighbour Heuristic,2.5-opt,1,153461.92,115149.06
+pr76,76,Nearest Neighbour Heuristic,Node Shift,1,153461.92,133922.57
+pr76,76,Nearest Neighbour Heuristic,Node Swap,1,153461.92,123434.11
+pr76,76,Nearest Neighbour Heuristic,2-opt,3,202873.36,119905.73
+pr76,76,Nearest Neighbour Heuristic,2.5-opt,3,202873.36,118144.01
+pr76,76,Nearest Neighbour Heuristic,Node Shift,3,202873.36,129303.01
+pr76,76,Nearest Neighbour Heuristic,Node Swap,3,202873.36,152924.62
+pr76,76,Nearest Neighbour Heuristic,2-opt,5,241544.21,111249.26
+pr76,76,Nearest Neighbour Heuristic,2.5-opt,5,241544.21,111130.34
+pr76,76,Nearest Neighbour Heuristic,Node Shift,5,241544.21,140050.20
+pr76,76,Nearest Neighbour Heuristic,Node Swap,5,241544.21,139619.43
+pr76,76,Nearest Insertion,2-opt,1,128992.68,122167.13
+pr76,76,Nearest Insertion,2.5-opt,1,128992.68,119249.37
+pr76,76,Nearest Insertion,Node Shift,1,128992.68,123883.11
+pr76,76,Nearest Insertion,Node Swap,1,128992.68,127818.08
+pr76,76,Nearest Insertion,2-opt,3,128359.59,122331.56
+pr76,76,Nearest Insertion,2.5-opt,3,128359.59,117589.53
+pr76,76,Nearest Insertion,Node Shift,3,128359.59,118452.69
+pr76,76,Nearest Insertion,Node Swap,3,128359.59,127585.53
+pr76,76,Nearest Insertion,2-opt,5,132198.52,116419.24
+pr76,76,Nearest Insertion,2.5-opt,5,132198.52,114178.29
+pr76,76,Nearest Insertion,Node Shift,5,132198.52,123493.82
+pr76,76,Nearest Insertion,Node Swap,5,132198.52,131045.59
+pr76,76,Cheapest Insertion,2-opt,1,125936.21,120233.54
+pr76,76,Cheapest Insertion,2.5-opt,1,125936.21,117589.53
+pr76,76,Cheapest Insertion,Node Shift,1,125936.21,117798.65
+pr76,76,Cheapest Insertion,Node Swap,1,125936.21,120442.67
+pr76,76,Cheapest Insertion,2-opt,3,128554.72,119214.75
+pr76,76,Cheapest Insertion,2.5-opt,3,128554.72,117014.70
+pr76,76,Cheapest Insertion,Node Shift,3,128554.72,122364.38
+pr76,76,Cheapest Insertion,Node Swap,3,128554.72,126112.91
+pr76,76,Cheapest Insertion,2-opt,5,119308.14,115108.73
+pr76,76,Cheapest Insertion,2.5-opt,5,119308.14,113686.74
+pr76,76,Cheapest Insertion,Node Shift,5,119308.14,113869.31
+pr76,76,Cheapest Insertion,Node Swap,5,119308.14,117973.77
+pr76,76,Farthest Insertion,2-opt,1,115427.37,111791.16
+pr76,76,Farthest Insertion,2.5-opt,1,115427.37,111582.39
+pr76,76,Farthest Insertion,Node Shift,1,115427.37,112684.41
+pr76,76,Farthest Insertion,Node Swap,1,115427.37,113110.14
+pr76,76,Farthest Insertion,2-opt,3,115273.60,110928.05
+pr76,76,Farthest Insertion,2.5-opt,3,115273.60,110557.23
+pr76,76,Farthest Insertion,Node Shift,3,115273.60,110557.23
+pr76,76,Farthest Insertion,Node Swap,3,115273.60,113027.07
+pr76,76,Farthest Insertion,2-opt,5,118418.94,111752.38
+pr76,76,Farthest Insertion,2.5-opt,5,118418.94,111365.43
+pr76,76,Farthest Insertion,Node Shift,5,118418.94,112684.41
+pr76,76,Farthest Insertion,Node Swap,5,118418.94,115093.51
+st70,70,Nearest Neighbour Heuristic,2-opt,1,823.78,740.04
+st70,70,Nearest Neighbour Heuristic,2.5-opt,1,823.78,719.35
+st70,70,Nearest Neighbour Heuristic,Node Shift,1,823.78,782.47
+st70,70,Nearest Neighbour Heuristic,Node Swap,1,823.78,776.43
+st70,70,Nearest Neighbour Heuristic,2-opt,3,1314.49,742.18
+st70,70,Nearest Neighbour Heuristic,2.5-opt,3,1314.49,720.47
+st70,70,Nearest Neighbour Heuristic,Node Shift,3,1314.49,822.28
+st70,70,Nearest Neighbour Heuristic,Node Swap,3,1314.49,870.46
+st70,70,Nearest Neighbour Heuristic,2-opt,5,1608.94,710.24
+st70,70,Nearest Neighbour Heuristic,2.5-opt,5,1608.94,707.70
+st70,70,Nearest Neighbour Heuristic,Node Shift,5,1608.94,787.43
+st70,70,Nearest Neighbour Heuristic,Node Swap,5,1608.94,953.91
+st70,70,Nearest Insertion,2-opt,1,818.02,763.80
+st70,70,Nearest Insertion,2.5-opt,1,818.02,733.59
+st70,70,Nearest Insertion,Node Shift,1,818.02,743.48
+st70,70,Nearest Insertion,Node Swap,1,818.02,789.20
+st70,70,Nearest Insertion,2-opt,3,779.90,741.50
+st70,70,Nearest Insertion,2.5-opt,3,779.90,733.80
+st70,70,Nearest Insertion,Node Shift,3,779.90,746.28
+st70,70,Nearest Insertion,Node Swap,3,779.90,769.70
+st70,70,Nearest Insertion,2-opt,5,783.75,742.21
+st70,70,Nearest Insertion,2.5-opt,5,783.75,700.51
+st70,70,Nearest Insertion,Node Shift,5,783.75,715.81
+st70,70,Nearest Insertion,Node Swap,5,783.75,778.58
+st70,70,Cheapest Insertion,2-opt,1,778.99,755.48
+st70,70,Cheapest Insertion,2.5-opt,1,778.99,725.69
+st70,70,Cheapest Insertion,Node Shift,1,778.99,737.92
+st70,70,Cheapest Insertion,Node Swap,1,778.99,742.43
+st70,70,Cheapest Insertion,2-opt,3,758.51,739.16
+st70,70,Cheapest Insertion,2.5-opt,3,758.51,703.44
+st70,70,Cheapest Insertion,Node Shift,3,758.51,725.86
+st70,70,Cheapest Insertion,Node Swap,3,758.51,742.16
+st70,70,Cheapest Insertion,2-opt,5,796.21,750.00
+st70,70,Cheapest Insertion,2.5-opt,5,796.21,700.41
+st70,70,Cheapest Insertion,Node Shift,5,796.21,710.46
+st70,70,Cheapest Insertion,Node Swap,5,796.21,790.34
+st70,70,Farthest Insertion,2-opt,1,752.09,724.15
+st70,70,Farthest Insertion,2.5-opt,1,752.09,712.46
+st70,70,Farthest Insertion,Node Shift,1,752.09,712.56
+st70,70,Farthest Insertion,Node Swap,1,752.09,727.77
+st70,70,Farthest Insertion,2-opt,3,764.04,698.21
+st70,70,Farthest Insertion,2.5-opt,3,764.04,692.23
+st70,70,Farthest Insertion,Node Shift,3,764.04,706.23
+st70,70,Farthest Insertion,Node Swap,3,764.04,713.37
+st70,70,Farthest Insertion,2-opt,5,741.03,719.32
+st70,70,Farthest Insertion,2.5-opt,5,741.03,698.67
+st70,70,Farthest Insertion,Node Shift,5,741.03,703.66
+st70,70,Farthest Insertion,Node Swap,5,741.03,719.32
+eil76,76,Nearest Neighbour Heuristic,2-opt,1,684.67,607.30
+eil76,76,Nearest Neighbour Heuristic,2.5-opt,1,684.67,586.65
+eil76,76,Nearest Neighbour Heuristic,Node Shift,1,684.67,602.05
+eil76,76,Nearest Neighbour Heuristic,Node Swap,1,684.67,622.70
+eil76,76,Nearest Neighbour Heuristic,2-opt,3,888.52,624.19
+eil76,76,Nearest Neighbour Heuristic,2.5-opt,3,888.52,574.57
+eil76,76,Nearest Neighbour Heuristic,Node Shift,3,888.52,617.33
+eil76,76,Nearest Neighbour Heuristic,Node Swap,3,888.52,675.75
+eil76,76,Nearest Neighbour Heuristic,2-opt,5,1224.14,585.22
+eil76,76,Nearest Neighbour Heuristic,2.5-opt,5,1224.14,568.44
+eil76,76,Nearest Neighbour Heuristic,Node Shift,5,1224.14,600.84
+eil76,76,Nearest Neighbour Heuristic,Node Swap,5,1224.14,708.73
+eil76,76,Nearest Insertion,2-opt,1,620.69,606.06
+eil76,76,Nearest Insertion,2.5-opt,1,620.69,583.57
+eil76,76,Nearest Insertion,Node Shift,1,620.69,573.41
+eil76,76,Nearest Insertion,Node Swap,1,620.69,606.06
+eil76,76,Nearest Insertion,2-opt,3,626.52,602.50
+eil76,76,Nearest Insertion,2.5-opt,3,626.52,579.08
+eil76,76,Nearest Insertion,Node Shift,3,626.52,583.40
+eil76,76,Nearest Insertion,Node Swap,3,626.52,608.70
+eil76,76,Nearest Insertion,2-opt,5,617.43,601.78
+eil76,76,Nearest Insertion,2.5-opt,5,617.43,588.28
+eil76,76,Nearest Insertion,Node Shift,5,617.43,582.90
+eil76,76,Nearest Insertion,Node Swap,5,617.43,609.19
+eil76,76,Cheapest Insertion,2-opt,1,625.99,602.22
+eil76,76,Cheapest Insertion,2.5-opt,1,625.99,580.73
+eil76,76,Cheapest Insertion,Node Shift,1,625.99,577.88
+eil76,76,Cheapest Insertion,Node Swap,1,625.99,621.14
+eil76,76,Cheapest Insertion,2-opt,3,596.16,587.94
+eil76,76,Cheapest Insertion,2.5-opt,3,596.16,576.47
+eil76,76,Cheapest Insertion,Node Shift,3,596.16,576.47
+eil76,76,Cheapest Insertion,Node Swap,3,596.16,587.94
+eil76,76,Cheapest Insertion,2-opt,5,618.25,590.42
+eil76,76,Cheapest Insertion,2.5-opt,5,618.25,566.58
+eil76,76,Cheapest Insertion,Node Shift,5,618.25,582.91
+eil76,76,Cheapest Insertion,Node Swap,5,618.25,599.69
+eil76,76,Farthest Insertion,2-opt,1,601.86,573.68
+eil76,76,Farthest Insertion,2.5-opt,1,601.86,559.53
+eil76,76,Farthest Insertion,Node Shift,1,601.86,560.70
+eil76,76,Farthest Insertion,Node Swap,1,601.86,577.52
+eil76,76,Farthest Insertion,2-opt,3,616.43,572.57
+eil76,76,Farthest Insertion,2.5-opt,3,616.43,557.63
+eil76,76,Farthest Insertion,Node Shift,3,616.43,566.75
+eil76,76,Farthest Insertion,Node Swap,3,616.43,591.98
+eil76,76,Farthest Insertion,2-opt,5,584.52,578.97
+eil76,76,Farthest Insertion,2.5-opt,5,584.52,569.43
+eil76,76,Farthest Insertion,Node Shift,5,584.52,574.80
+eil76,76,Farthest Insertion,Node Swap,5,584.52,575.95
+kroE100,100,Nearest Neighbour Heuristic,2-opt,1,27462.66,24312.11
+kroE100,100,Nearest Neighbour Heuristic,2.5-opt,1,27462.66,22933.21
+kroE100,100,Nearest Neighbour Heuristic,Node Shift,1,27462.66,25831.63
+kroE100,100,Nearest Neighbour Heuristic,Node Swap,1,27462.66,26081.37
+kroE100,100,Nearest Neighbour Heuristic,2-opt,3,47923.57,23070.59
+kroE100,100,Nearest Neighbour Heuristic,2.5-opt,3,47923.57,22793.00
+kroE100,100,Nearest Neighbour Heuristic,Node Shift,3,47923.57,26978.10
+kroE100,100,Nearest Neighbour Heuristic,Node Swap,3,47923.57,28537.13
+kroE100,100,Nearest Neighbour Heuristic,2-opt,5,55116.81,24142.11
+kroE100,100,Nearest Neighbour Heuristic,2.5-opt,5,55116.81,23427.62
+kroE100,100,Nearest Neighbour Heuristic,Node Shift,5,55116.81,27356.20
+kroE100,100,Nearest Neighbour Heuristic,Node Swap,5,55116.81,38151.67
+kroE100,100,Nearest Insertion,2-opt,1,27699.73,24397.55
+kroE100,100,Nearest Insertion,2.5-opt,1,27699.73,23729.02
+kroE100,100,Nearest Insertion,Node Shift,1,27699.73,23597.01
+kroE100,100,Nearest Insertion,Node Swap,1,27699.73,26123.78
+kroE100,100,Nearest Insertion,2-opt,3,26769.45,24390.34
+kroE100,100,Nearest Insertion,2.5-opt,3,26769.45,23197.48
+kroE100,100,Nearest Insertion,Node Shift,3,26769.45,23330.75
+kroE100,100,Nearest Insertion,Node Swap,3,26769.45,25517.30
+kroE100,100,Nearest Insertion,2-opt,5,26152.34,25315.61
+kroE100,100,Nearest Insertion,2.5-opt,5,26152.34,23724.22
+kroE100,100,Nearest Insertion,Node Shift,5,26152.34,24242.74
+kroE100,100,Nearest Insertion,Node Swap,5,26152.34,25810.48
+kroE100,100,Cheapest Insertion,2-opt,1,25902.00,23712.08
+kroE100,100,Cheapest Insertion,2.5-opt,1,25902.00,22803.79
+kroE100,100,Cheapest Insertion,Node Shift,1,25902.00,23700.33
+kroE100,100,Cheapest Insertion,Node Swap,1,25902.00,25065.27
+kroE100,100,Cheapest Insertion,2-opt,3,25517.00,24156.41
+kroE100,100,Cheapest Insertion,2.5-opt,3,25517.00,23156.58
+kroE100,100,Cheapest Insertion,Node Shift,3,25517.00,22819.00
+kroE100,100,Cheapest Insertion,Node Swap,3,25517.00,24830.78
+kroE100,100,Cheapest Insertion,2-opt,5,25633.19,25398.30
+kroE100,100,Cheapest Insertion,2.5-opt,5,25633.19,23305.49
+kroE100,100,Cheapest Insertion,Node Shift,5,25633.19,23502.29
+kroE100,100,Cheapest Insertion,Node Swap,5,25633.19,25421.03
+kroE100,100,Farthest Insertion,2-opt,1,24712.13,22980.80
+kroE100,100,Farthest Insertion,2.5-opt,1,24712.13,22586.16
+kroE100,100,Farthest Insertion,Node Shift,1,24712.13,23373.46
+kroE100,100,Farthest Insertion,Node Swap,1,24712.13,23714.94
+kroE100,100,Farthest Insertion,2-opt,3,24789.38,23924.76
+kroE100,100,Farthest Insertion,2.5-opt,3,24789.38,22885.99
+kroE100,100,Farthest Insertion,Node Shift,3,24789.38,23063.10
+kroE100,100,Farthest Insertion,Node Swap,3,24789.38,24170.46
+kroE100,100,Farthest Insertion,2-opt,5,23936.95,22730.64
+kroE100,100,Farthest Insertion,2.5-opt,5,23936.95,22336.00
+kroE100,100,Farthest Insertion,Node Shift,5,23936.95,22784.26
+kroE100,100,Farthest Insertion,Node Swap,5,23936.95,23196.44
+kroD100,100,Nearest Neighbour Heuristic,2-opt,1,26950.46,22718.59
+kroD100,100,Nearest Neighbour Heuristic,2.5-opt,1,26950.46,22545.75
+kroD100,100,Nearest Neighbour Heuristic,Node Shift,1,26950.46,24522.94
+kroD100,100,Nearest Neighbour Heuristic,Node Swap,1,26950.46,26580.81
+kroD100,100,Nearest Neighbour Heuristic,2-opt,3,42045.51,22486.24
+kroD100,100,Nearest Neighbour Heuristic,2.5-opt,3,42045.51,22260.03
+kroD100,100,Nearest Neighbour Heuristic,Node Shift,3,42045.51,27212.40
+kroD100,100,Nearest Neighbour Heuristic,Node Swap,3,42045.51,29951.12
+kroD100,100,Nearest Neighbour Heuristic,2-opt,5,57107.62,23759.82
+kroD100,100,Nearest Neighbour Heuristic,2.5-opt,5,57107.62,23409.89
+kroD100,100,Nearest Neighbour Heuristic,Node Shift,5,57107.62,26891.65
+kroD100,100,Nearest Neighbour Heuristic,Node Swap,5,57107.62,33336.94
+kroD100,100,Nearest Insertion,2-opt,1,25220.24,24428.78
+kroD100,100,Nearest Insertion,2.5-opt,1,25220.24,22996.49
+kroD100,100,Nearest Insertion,Node Shift,1,25220.24,24178.58
+kroD100,100,Nearest Insertion,Node Swap,1,25220.24,25120.45
+kroD100,100,Nearest Insertion,2-opt,3,25944.52,24973.56
+kroD100,100,Nearest Insertion,2.5-opt,3,25944.52,23096.71
+kroD100,100,Nearest Insertion,Node Shift,3,25944.52,24036.89
+kroD100,100,Nearest Insertion,Node Swap,3,25944.52,25870.53
+kroD100,100,Nearest Insertion,2-opt,5,25503.99,23447.02
+kroD100,100,Nearest Insertion,2.5-opt,5,25503.99,22440.35
+kroD100,100,Nearest Insertion,Node Shift,5,25503.99,22849.41
+kroD100,100,Nearest Insertion,Node Swap,5,25503.99,24661.86
+kroD100,100,Cheapest Insertion,2-opt,1,25204.27,24251.67
+kroD100,100,Cheapest Insertion,2.5-opt,1,25204.27,22907.20
+kroD100,100,Cheapest Insertion,Node Shift,1,25204.27,24089.29
+kroD100,100,Cheapest Insertion,Node Swap,1,25204.27,24967.09
+kroD100,100,Cheapest Insertion,2-opt,3,25263.07,23170.16
+kroD100,100,Cheapest Insertion,2.5-opt,3,25263.07,22875.26
+kroD100,100,Cheapest Insertion,Node Shift,3,25263.07,22950.40
+kroD100,100,Cheapest Insertion,Node Swap,3,25263.07,23843.82
+kroD100,100,Cheapest Insertion,2-opt,5,25761.92,24032.33
+kroD100,100,Cheapest Insertion,2.5-opt,5,25761.92,22447.75
+kroD100,100,Cheapest Insertion,Node Shift,5,25761.92,22797.87
+kroD100,100,Cheapest Insertion,Node Swap,5,25761.92,25118.13
+kroD100,100,Farthest Insertion,2-opt,1,23165.65,22254.26
+kroD100,100,Farthest Insertion,2.5-opt,1,23165.65,22182.12
+kroD100,100,Farthest Insertion,Node Shift,1,23165.65,22087.82
+kroD100,100,Farthest Insertion,Node Swap,1,23165.65,23028.00
+kroD100,100,Farthest Insertion,2-opt,3,23149.20,22444.53
+kroD100,100,Farthest Insertion,2.5-opt,3,23149.20,22306.28
+kroD100,100,Farthest Insertion,Node Shift,3,23149.20,22211.97
+kroD100,100,Farthest Insertion,Node Swap,3,23149.20,23083.72
+kroD100,100,Farthest Insertion,2-opt,5,22341.88,21793.13
+kroD100,100,Farthest Insertion,2.5-opt,5,22341.88,21720.99
+kroD100,100,Farthest Insertion,Node Shift,5,22341.88,21720.99
+kroD100,100,Farthest Insertion,Node Swap,5,22341.88,22141.46
+kroC100,100,Nearest Neighbour Heuristic,2-opt,1,26327.36,22533.73
+kroC100,100,Nearest Neighbour Heuristic,2.5-opt,1,26327.36,22203.43
+kroC100,100,Nearest Neighbour Heuristic,Node Shift,1,26327.36,23823.15
+kroC100,100,Nearest Neighbour Heuristic,Node Swap,1,26327.36,25713.21
+kroC100,100,Nearest Neighbour Heuristic,2-opt,3,51395.54,23191.09
+kroC100,100,Nearest Neighbour Heuristic,2.5-opt,3,51395.54,22286.08
+kroC100,100,Nearest Neighbour Heuristic,Node Shift,3,51395.54,25201.46
+kroC100,100,Nearest Neighbour Heuristic,Node Swap,3,51395.54,29608.04
+kroC100,100,Nearest Neighbour Heuristic,2-opt,5,54690.07,22062.54
+kroC100,100,Nearest Neighbour Heuristic,2.5-opt,5,54690.07,21429.78
+kroC100,100,Nearest Neighbour Heuristic,Node Shift,5,54690.07,25645.14
+kroC100,100,Nearest Neighbour Heuristic,Node Swap,5,54690.07,31817.65
+kroC100,100,Nearest Insertion,2-opt,1,25637.12,23402.99
+kroC100,100,Nearest Insertion,2.5-opt,1,25637.12,22842.50
+kroC100,100,Nearest Insertion,Node Shift,1,25637.12,23244.05
+kroC100,100,Nearest Insertion,Node Swap,1,25637.12,25129.73
+kroC100,100,Nearest Insertion,2-opt,3,26332.51,23913.75
+kroC100,100,Nearest Insertion,2.5-opt,3,26332.51,23049.12
+kroC100,100,Nearest Insertion,Node Shift,3,26332.51,23029.37
+kroC100,100,Nearest Insertion,Node Swap,3,26332.51,25558.69
+kroC100,100,Nearest Insertion,2-opt,5,26074.55,24670.35
+kroC100,100,Nearest Insertion,2.5-opt,5,26074.55,22009.54
+kroC100,100,Nearest Insertion,Node Shift,5,26074.55,23261.44
+kroC100,100,Nearest Insertion,Node Swap,5,26074.55,25872.91
+kroC100,100,Cheapest Insertion,2-opt,1,25262.17,24286.57
+kroC100,100,Cheapest Insertion,2.5-opt,1,25262.17,22914.53
+kroC100,100,Cheapest Insertion,Node Shift,1,25262.17,22911.46
+kroC100,100,Cheapest Insertion,Node Swap,1,25262.17,24447.57
+kroC100,100,Cheapest Insertion,2-opt,3,25733.77,23106.29
+kroC100,100,Cheapest Insertion,2.5-opt,3,25733.77,22361.77
+kroC100,100,Cheapest Insertion,Node Shift,3,25733.77,23515.93
+kroC100,100,Cheapest Insertion,Node Swap,3,25733.77,24455.27
+kroC100,100,Cheapest Insertion,2-opt,5,25582.36,23821.79
+kroC100,100,Cheapest Insertion,2.5-opt,5,25582.36,22575.85
+kroC100,100,Cheapest Insertion,Node Shift,5,25582.36,22613.78
+kroC100,100,Cheapest Insertion,Node Swap,5,25582.36,24325.31
+kroC100,100,Farthest Insertion,2-opt,1,21783.45,21401.57
+kroC100,100,Farthest Insertion,2.5-opt,1,21783.45,21108.53
+kroC100,100,Farthest Insertion,Node Shift,1,21783.45,21326.07
+kroC100,100,Farthest Insertion,Node Swap,1,21783.45,21681.46
+kroC100,100,Farthest Insertion,2-opt,3,21783.45,21401.57
+kroC100,100,Farthest Insertion,2.5-opt,3,21783.45,21108.53
+kroC100,100,Farthest Insertion,Node Shift,3,21783.45,21326.07
+kroC100,100,Farthest Insertion,Node Swap,3,21783.45,21681.46
+kroC100,100,Farthest Insertion,2-opt,5,22614.13,21393.81
+kroC100,100,Farthest Insertion,2.5-opt,5,22614.13,21242.11
+kroC100,100,Farthest Insertion,Node Shift,5,22614.13,22167.74
+kroC100,100,Farthest Insertion,Node Swap,5,22614.13,22322.78
+lin105,105,Nearest Neighbour Heuristic,2-opt,1,20362.76,16199.70
+lin105,105,Nearest Neighbour Heuristic,2.5-opt,1,20362.76,15571.23
+lin105,105,Nearest Neighbour Heuristic,Node Shift,1,20362.76,17613.00
+lin105,105,Nearest Neighbour Heuristic,Node Swap,1,20362.76,19631.42
+lin105,105,Nearest Neighbour Heuristic,2-opt,3,30758.97,14969.20
+lin105,105,Nearest Neighbour Heuristic,2.5-opt,3,30758.97,14939.32
+lin105,105,Nearest Neighbour Heuristic,Node Shift,3,30758.97,16360.78
+lin105,105,Nearest Neighbour Heuristic,Node Swap,3,30758.97,20205.39
+lin105,105,Nearest Neighbour Heuristic,2-opt,5,44618.67,16254.77
+lin105,105,Nearest Neighbour Heuristic,2.5-opt,5,44618.67,15162.39
+lin105,105,Nearest Neighbour Heuristic,Node Shift,5,44618.67,20827.17
+lin105,105,Nearest Neighbour Heuristic,Node Swap,5,44618.67,22633.61
+lin105,105,Nearest Insertion,2-opt,1,18596.31,15504.39
+lin105,105,Nearest Insertion,2.5-opt,1,18596.31,15022.39
+lin105,105,Nearest Insertion,Node Shift,1,18596.31,16476.04
+lin105,105,Nearest Insertion,Node Swap,1,18596.31,18421.11
+lin105,105,Nearest Insertion,2-opt,3,17170.73,16408.72
+lin105,105,Nearest Insertion,2.5-opt,3,17170.73,16037.49
+lin105,105,Nearest Insertion,Node Shift,3,17170.73,16245.01
+lin105,105,Nearest Insertion,Node Swap,3,17170.73,16757.81
+lin105,105,Nearest Insertion,2-opt,5,17834.28,16564.74
+lin105,105,Nearest Insertion,2.5-opt,5,17834.28,15767.95
+lin105,105,Nearest Insertion,Node Shift,5,17834.28,15845.62
+lin105,105,Nearest Insertion,Node Swap,5,17834.28,17214.20
+lin105,105,Cheapest Insertion,2-opt,1,16934.62,16035.40
+lin105,105,Cheapest Insertion,2.5-opt,1,16934.62,15250.54
+lin105,105,Cheapest Insertion,Node Shift,1,16934.62,15918.78
+lin105,105,Cheapest Insertion,Node Swap,1,16934.62,16538.70
+lin105,105,Cheapest Insertion,2-opt,3,17107.53,16475.87
+lin105,105,Cheapest Insertion,2.5-opt,3,17107.53,15811.34
+lin105,105,Cheapest Insertion,Node Shift,3,17107.53,15893.26
+lin105,105,Cheapest Insertion,Node Swap,3,17107.53,16640.45
+lin105,105,Cheapest Insertion,2-opt,5,16902.37,16349.51
+lin105,105,Cheapest Insertion,2.5-opt,5,16902.37,15712.29
+lin105,105,Cheapest Insertion,Node Shift,5,16902.37,15712.29
+lin105,105,Cheapest Insertion,Node Swap,5,16902.37,16438.24
+lin105,105,Farthest Insertion,2-opt,1,15690.18,15305.08
+lin105,105,Farthest Insertion,2.5-opt,1,15690.18,15294.65
+lin105,105,Farthest Insertion,Node Shift,1,15690.18,15294.65
+lin105,105,Farthest Insertion,Node Swap,1,15690.18,15455.09
+lin105,105,Farthest Insertion,2-opt,3,15463.10,15118.01
+lin105,105,Farthest Insertion,2.5-opt,3,15463.10,15107.58
+lin105,105,Farthest Insertion,Node Shift,3,15463.10,15172.65
+lin105,105,Farthest Insertion,Node Swap,3,15463.10,15183.09
+lin105,105,Farthest Insertion,2-opt,5,15700.72,15369.24
+lin105,105,Farthest Insertion,2.5-opt,5,15700.72,15358.81
+lin105,105,Farthest Insertion,Node Shift,5,15700.72,15358.81
+lin105,105,Farthest Insertion,Node Swap,5,15700.72,15369.24
+kroB100,100,Nearest Neighbour Heuristic,2-opt,1,29190.41,22527.19
+kroB100,100,Nearest Neighbour Heuristic,2.5-opt,1,29190.41,22361.53
+kroB100,100,Nearest Neighbour Heuristic,Node Shift,1,29190.41,25242.91
+kroB100,100,Nearest Neighbour Heuristic,Node Swap,1,29190.41,28421.90
+kroB100,100,Nearest Neighbour Heuristic,2-opt,3,52363.08,23472.75
+kroB100,100,Nearest Neighbour Heuristic,2.5-opt,3,52363.08,23233.80
+kroB100,100,Nearest Neighbour Heuristic,Node Shift,3,52363.08,27858.15
+kroB100,100,Nearest Neighbour Heuristic,Node Swap,3,52363.08,31706.29
+kroB100,100,Nearest Neighbour Heuristic,2-opt,5,59035.75,24014.62
+kroB100,100,Nearest Neighbour Heuristic,2.5-opt,5,59035.75,23291.60
+kroB100,100,Nearest Neighbour Heuristic,Node Shift,5,59035.75,31987.37
+kroB100,100,Nearest Neighbour Heuristic,Node Swap,5,59035.75,35263.18
+kroB100,100,Nearest Insertion,2-opt,1,26874.35,24277.00
+kroB100,100,Nearest Insertion,2.5-opt,1,26874.35,22832.44
+kroB100,100,Nearest Insertion,Node Shift,1,26874.35,23867.65
+kroB100,100,Nearest Insertion,Node Swap,1,26874.35,26064.28
+kroB100,100,Nearest Insertion,2-opt,3,26291.46,25601.63
+kroB100,100,Nearest Insertion,2.5-opt,3,26291.46,23799.18
+kroB100,100,Nearest Insertion,Node Shift,3,26291.46,23799.18
+kroB100,100,Nearest Insertion,Node Swap,3,26291.46,25601.63
+kroB100,100,Nearest Insertion,2-opt,5,27047.82,24899.90
+kroB100,100,Nearest Insertion,2.5-opt,5,27047.82,24539.47
+kroB100,100,Nearest Insertion,Node Shift,5,27047.82,25531.31
+kroB100,100,Nearest Insertion,Node Swap,5,27047.82,26379.26
+kroB100,100,Cheapest Insertion,2-opt,1,25580.92,24155.21
+kroB100,100,Cheapest Insertion,2.5-opt,1,25580.92,24134.38
+kroB100,100,Cheapest Insertion,Node Shift,1,25580.92,24134.38
+kroB100,100,Cheapest Insertion,Node Swap,1,25580.92,24704.54
+kroB100,100,Cheapest Insertion,2-opt,3,25943.83,24582.07
+kroB100,100,Cheapest Insertion,2.5-opt,3,25943.83,23593.20
+kroB100,100,Cheapest Insertion,Node Shift,3,25943.83,23707.15
+kroB100,100,Cheapest Insertion,Node Swap,3,25943.83,24993.06
+kroB100,100,Cheapest Insertion,2-opt,5,26248.69,25161.37
+kroB100,100,Cheapest Insertion,2.5-opt,5,26248.69,24563.89
+kroB100,100,Cheapest Insertion,Node Shift,5,26248.69,24513.07
+kroB100,100,Cheapest Insertion,Node Swap,5,26248.69,25527.47
+kroB100,100,Farthest Insertion,2-opt,1,24568.47,23394.38
+kroB100,100,Farthest Insertion,2.5-opt,1,24568.47,22547.02
+kroB100,100,Farthest Insertion,Node Shift,1,24568.47,22973.46
+kroB100,100,Farthest Insertion,Node Swap,1,24568.47,24144.12
+kroB100,100,Farthest Insertion,2-opt,3,24718.56,23847.54
+kroB100,100,Farthest Insertion,2.5-opt,3,24718.56,22998.58
+kroB100,100,Farthest Insertion,Node Shift,3,24718.56,22932.19
+kroB100,100,Farthest Insertion,Node Swap,3,24718.56,24311.15
+kroB100,100,Farthest Insertion,2-opt,5,24215.25,23502.19
+kroB100,100,Farthest Insertion,2.5-opt,5,24215.25,23317.99
+kroB100,100,Farthest Insertion,Node Shift,5,24215.25,23537.00
+kroB100,100,Farthest Insertion,Node Swap,5,24215.25,23963.45
+eil101,101,Nearest Neighbour Heuristic,2-opt,1,828.59,671.96
+eil101,101,Nearest Neighbour Heuristic,2.5-opt,1,828.59,654.82
+eil101,101,Nearest Neighbour Heuristic,Node Shift,1,828.59,705.54
+eil101,101,Nearest Neighbour Heuristic,Node Swap,1,828.59,706.49
+eil101,101,Nearest Neighbour Heuristic,2-opt,3,1212.75,690.38
+eil101,101,Nearest Neighbour Heuristic,2.5-opt,3,1212.75,678.74
+eil101,101,Nearest Neighbour Heuristic,Node Shift,3,1212.75,737.03
+eil101,101,Nearest Neighbour Heuristic,Node Swap,3,1212.75,809.95
+eil101,101,Nearest Neighbour Heuristic,2-opt,5,1402.58,717.37
+eil101,101,Nearest Neighbour Heuristic,2.5-opt,5,1402.58,673.90
+eil101,101,Nearest Neighbour Heuristic,Node Shift,5,1402.58,730.55
+eil101,101,Nearest Neighbour Heuristic,Node Swap,5,1402.58,842.01
+eil101,101,Nearest Insertion,2-opt,1,741.06,690.52
+eil101,101,Nearest Insertion,2.5-opt,1,741.06,682.50
+eil101,101,Nearest Insertion,Node Shift,1,741.06,682.97
+eil101,101,Nearest Insertion,Node Swap,1,741.06,724.37
+eil101,101,Nearest Insertion,2-opt,3,759.93,700.89
+eil101,101,Nearest Insertion,2.5-opt,3,759.93,670.55
+eil101,101,Nearest Insertion,Node Shift,3,759.93,676.40
+eil101,101,Nearest Insertion,Node Swap,3,759.93,735.04
+eil101,101,Nearest Insertion,2-opt,5,731.09,674.86
+eil101,101,Nearest Insertion,2.5-opt,5,731.09,669.54
+eil101,101,Nearest Insertion,Node Shift,5,731.09,681.07
+eil101,101,Nearest Insertion,Node Swap,5,731.09,705.98
+eil101,101,Cheapest Insertion,2-opt,1,715.39,686.89
+eil101,101,Cheapest Insertion,2.5-opt,1,715.39,674.55
+eil101,101,Cheapest Insertion,Node Shift,1,715.39,670.73
+eil101,101,Cheapest Insertion,Node Swap,1,715.39,686.89
+eil101,101,Cheapest Insertion,2-opt,3,747.66,700.45
+eil101,101,Cheapest Insertion,2.5-opt,3,747.66,668.52
+eil101,101,Cheapest Insertion,Node Shift,3,747.66,679.82
+eil101,101,Cheapest Insertion,Node Swap,3,747.66,709.53
+eil101,101,Cheapest Insertion,2-opt,5,693.69,684.28
+eil101,101,Cheapest Insertion,2.5-opt,5,693.69,670.74
+eil101,101,Cheapest Insertion,Node Shift,5,693.69,665.27
+eil101,101,Cheapest Insertion,Node Swap,5,693.69,684.05
+eil101,101,Farthest Insertion,2-opt,1,703.57,679.72
+eil101,101,Farthest Insertion,2.5-opt,1,703.57,668.72
+eil101,101,Farthest Insertion,Node Shift,1,703.57,671.89
+eil101,101,Farthest Insertion,Node Swap,1,703.57,686.20
+eil101,101,Farthest Insertion,2-opt,3,723.92,692.02
+eil101,101,Farthest Insertion,2.5-opt,3,723.92,672.11
+eil101,101,Farthest Insertion,Node Shift,3,723.92,691.20
+eil101,101,Farthest Insertion,Node Swap,3,723.92,715.25
+eil101,101,Farthest Insertion,2-opt,5,711.61,686.82
+eil101,101,Farthest Insertion,2.5-opt,5,711.61,666.70
+eil101,101,Farthest Insertion,Node Shift,5,711.61,676.53
+eil101,101,Farthest Insertion,Node Swap,5,711.61,700.54
+kroA100,100,Nearest Neighbour Heuristic,2-opt,1,27811.36,22831.11
+kroA100,100,Nearest Neighbour Heuristic,2.5-opt,1,27811.36,21836.95
+kroA100,100,Nearest Neighbour Heuristic,Node Shift,1,27811.36,24476.94
+kroA100,100,Nearest Neighbour Heuristic,Node Swap,1,27811.36,24151.64
+kroA100,100,Nearest Neighbour Heuristic,2-opt,3,50523.17,22684.77
+kroA100,100,Nearest Neighbour Heuristic,2.5-opt,3,50523.17,22167.51
+kroA100,100,Nearest Neighbour Heuristic,Node Shift,3,50523.17,29140.69
+kroA100,100,Nearest Neighbour Heuristic,Node Swap,3,50523.17,34364.02
+kroA100,100,Nearest Neighbour Heuristic,2-opt,5,61383.84,23528.34
+kroA100,100,Nearest Neighbour Heuristic,2.5-opt,5,61383.84,22891.18
+kroA100,100,Nearest Neighbour Heuristic,Node Shift,5,61383.84,25332.53
+kroA100,100,Nearest Neighbour Heuristic,Node Swap,5,61383.84,33292.87
+kroA100,100,Nearest Insertion,2-opt,1,25785.79,23681.97
+kroA100,100,Nearest Insertion,2.5-opt,1,25785.79,22809.67
+kroA100,100,Nearest Insertion,Node Shift,1,25785.79,22809.67
+kroA100,100,Nearest Insertion,Node Swap,1,25785.79,24881.06
+kroA100,100,Nearest Insertion,2-opt,3,24438.09,24235.78
+kroA100,100,Nearest Insertion,2.5-opt,3,24438.09,23869.19
+kroA100,100,Nearest Insertion,Node Shift,3,24438.09,23869.19
+kroA100,100,Nearest Insertion,Node Swap,3,24438.09,24438.09
+kroA100,100,Nearest Insertion,2-opt,5,26578.53,24755.24
+kroA100,100,Nearest Insertion,2.5-opt,5,26578.53,24261.32
+kroA100,100,Nearest Insertion,Node Shift,5,26578.53,24642.56
+kroA100,100,Nearest Insertion,Node Swap,5,26578.53,25452.89
+kroA100,100,Cheapest Insertion,2-opt,1,24307.78,23556.65
+kroA100,100,Cheapest Insertion,2.5-opt,1,24307.78,22769.80
+kroA100,100,Cheapest Insertion,Node Shift,1,24307.78,22692.05
+kroA100,100,Cheapest Insertion,Node Swap,1,24307.78,23556.65
+kroA100,100,Cheapest Insertion,2-opt,3,23345.60,23037.16
+kroA100,100,Cheapest Insertion,2.5-opt,3,23345.60,22688.74
+kroA100,100,Cheapest Insertion,Node Shift,3,23345.60,22688.74
+kroA100,100,Cheapest Insertion,Node Swap,3,23345.60,23037.16
+kroA100,100,Cheapest Insertion,2-opt,5,24226.93,23103.99
+kroA100,100,Cheapest Insertion,2.5-opt,5,24226.93,22252.19
+kroA100,100,Cheapest Insertion,Node Shift,5,24226.93,22346.56
+kroA100,100,Cheapest Insertion,Node Swap,5,24226.93,23973.31
+kroA100,100,Farthest Insertion,2-opt,1,24783.86,23060.02
+kroA100,100,Farthest Insertion,2.5-opt,1,24783.86,22331.36
+kroA100,100,Farthest Insertion,Node Shift,1,24783.86,22331.36
+kroA100,100,Farthest Insertion,Node Swap,1,24783.86,24055.57
+kroA100,100,Farthest Insertion,2-opt,3,24697.32,22928.84
+kroA100,100,Farthest Insertion,2.5-opt,3,24697.32,22540.42
+kroA100,100,Farthest Insertion,Node Shift,3,24697.32,22779.52
+kroA100,100,Farthest Insertion,Node Swap,3,24697.32,23897.60
+kroA100,100,Farthest Insertion,2-opt,5,22219.33,21840.73
+kroA100,100,Farthest Insertion,2.5-opt,5,22219.33,21579.43
+kroA100,100,Farthest Insertion,Node Shift,5,22219.33,21650.58
+kroA100,100,Farthest Insertion,Node Swap,5,22219.33,21853.47
+rat99,99,Nearest Neighbour Heuristic,2-opt,1,1561.90,1244.08
+rat99,99,Nearest Neighbour Heuristic,2.5-opt,1,1561.90,1244.08
+rat99,99,Nearest Neighbour Heuristic,Node Shift,1,1561.90,1376.29
+rat99,99,Nearest Neighbour Heuristic,Node Swap,1,1561.90,1502.98
+rat99,99,Nearest Neighbour Heuristic,2-opt,3,2419.78,1333.17
+rat99,99,Nearest Neighbour Heuristic,2.5-opt,3,2419.78,1296.34
+rat99,99,Nearest Neighbour Heuristic,Node Shift,3,2419.78,1440.35
+rat99,99,Nearest Neighbour Heuristic,Node Swap,3,2419.78,1702.92
+rat99,99,Nearest Neighbour Heuristic,2-opt,5,2840.13,1369.19
+rat99,99,Nearest Neighbour Heuristic,2.5-opt,5,2840.13,1323.89
+rat99,99,Nearest Neighbour Heuristic,Node Shift,5,2840.13,1497.20
+rat99,99,Nearest Neighbour Heuristic,Node Swap,5,2840.13,1768.30
+rat99,99,Nearest Insertion,2-opt,1,1499.57,1393.58
+rat99,99,Nearest Insertion,2.5-opt,1,1499.57,1318.47
+rat99,99,Nearest Insertion,Node Shift,1,1499.57,1312.22
+rat99,99,Nearest Insertion,Node Swap,1,1499.57,1420.60
+rat99,99,Nearest Insertion,2-opt,3,1520.14,1333.24
+rat99,99,Nearest Insertion,2.5-opt,3,1520.14,1269.20
+rat99,99,Nearest Insertion,Node Shift,3,1520.14,1315.08
+rat99,99,Nearest Insertion,Node Swap,3,1520.14,1422.33
+rat99,99,Nearest Insertion,2-opt,5,1531.40,1361.54
+rat99,99,Nearest Insertion,2.5-opt,5,1531.40,1286.94
+rat99,99,Nearest Insertion,Node Shift,5,1531.40,1262.92
+rat99,99,Nearest Insertion,Node Swap,5,1531.40,1451.72
+rat99,99,Cheapest Insertion,2-opt,1,1476.12,1364.87
+rat99,99,Cheapest Insertion,2.5-opt,1,1476.12,1279.47
+rat99,99,Cheapest Insertion,Node Shift,1,1476.12,1279.47
+rat99,99,Cheapest Insertion,Node Swap,1,1476.12,1412.23
+rat99,99,Cheapest Insertion,2-opt,3,1464.65,1351.14
+rat99,99,Cheapest Insertion,2.5-opt,3,1464.65,1265.05
+rat99,99,Cheapest Insertion,Node Shift,3,1464.65,1265.05
+rat99,99,Cheapest Insertion,Node Swap,3,1464.65,1432.16
+rat99,99,Cheapest Insertion,2-opt,5,1429.72,1294.06
+rat99,99,Cheapest Insertion,2.5-opt,5,1429.72,1273.82
+rat99,99,Cheapest Insertion,Node Shift,5,1429.72,1267.84
+rat99,99,Cheapest Insertion,Node Swap,5,1429.72,1332.06
+rat99,99,Farthest Insertion,2-opt,1,1275.09,1267.96
+rat99,99,Farthest Insertion,2.5-opt,1,1275.09,1258.32
+rat99,99,Farthest Insertion,Node Shift,1,1275.09,1258.32
+rat99,99,Farthest Insertion,Node Swap,1,1275.09,1275.09
+rat99,99,Farthest Insertion,2-opt,3,1393.27,1353.37
+rat99,99,Farthest Insertion,2.5-opt,3,1393.27,1316.46
+rat99,99,Farthest Insertion,Node Shift,3,1393.27,1301.29
+rat99,99,Farthest Insertion,Node Swap,3,1393.27,1362.54
+rat99,99,Farthest Insertion,2-opt,5,1361.61,1298.65
+rat99,99,Farthest Insertion,2.5-opt,5,1361.61,1265.32
+rat99,99,Farthest Insertion,Node Shift,5,1361.61,1291.51
+rat99,99,Farthest Insertion,Node Swap,5,1361.61,1346.89
+pr124,124,Nearest Neighbour Heuristic,2-opt,1,69299.43,60665.35
+pr124,124,Nearest Neighbour Heuristic,2.5-opt,1,69299.43,59612.69
+pr124,124,Nearest Neighbour Heuristic,Node Shift,1,69299.43,64381.94
+pr124,124,Nearest Neighbour Heuristic,Node Swap,1,69299.43,65186.53
+pr124,124,Nearest Neighbour Heuristic,2-opt,3,135691.13,61700.52
+pr124,124,Nearest Neighbour Heuristic,2.5-opt,3,135691.13,59086.81
+pr124,124,Nearest Neighbour Heuristic,Node Shift,3,135691.13,88886.10
+pr124,124,Nearest Neighbour Heuristic,Node Swap,3,135691.13,92246.95
+pr124,124,Nearest Neighbour Heuristic,2-opt,5,185866.23,61844.09
+pr124,124,Nearest Neighbour Heuristic,2.5-opt,5,185866.23,61844.09
+pr124,124,Nearest Neighbour Heuristic,Node Shift,5,185866.23,76327.95
+pr124,124,Nearest Neighbour Heuristic,Node Swap,5,185866.23,93583.27
+pr124,124,Nearest Insertion,2-opt,1,68178.15,61905.51
+pr124,124,Nearest Insertion,2.5-opt,1,68178.15,61168.31
+pr124,124,Nearest Insertion,Node Shift,1,68178.15,65059.57
+pr124,124,Nearest Insertion,Node Swap,1,68178.15,66905.21
+pr124,124,Nearest Insertion,2-opt,3,64102.83,61965.57
+pr124,124,Nearest Insertion,2.5-opt,3,64102.83,61168.31
+pr124,124,Nearest Insertion,Node Shift,3,64102.83,62523.35
+pr124,124,Nearest Insertion,Node Swap,3,64102.83,63891.98
+pr124,124,Nearest Insertion,2-opt,5,66578.63,63391.56
+pr124,124,Nearest Insertion,2.5-opt,5,66578.63,63334.76
+pr124,124,Nearest Insertion,Node Shift,5,66578.63,65204.12
+pr124,124,Nearest Insertion,Node Swap,5,66578.63,65180.59
+pr124,124,Cheapest Insertion,2-opt,1,65318.19,62237.54
+pr124,124,Cheapest Insertion,2.5-opt,1,65318.19,60564.50
+pr124,124,Cheapest Insertion,Node Shift,1,65318.19,61832.55
+pr124,124,Cheapest Insertion,Node Swap,1,65318.19,63935.63
+pr124,124,Cheapest Insertion,2-opt,3,66454.45,63007.49
+pr124,124,Cheapest Insertion,2.5-opt,3,66454.45,60550.86
+pr124,124,Cheapest Insertion,Node Shift,3,66454.45,61193.01
+pr124,124,Cheapest Insertion,Node Swap,3,66454.45,65494.47
+pr124,124,Cheapest Insertion,2-opt,5,67478.89,62342.94
+pr124,124,Cheapest Insertion,2.5-opt,5,67478.89,61168.31
+pr124,124,Cheapest Insertion,Node Shift,5,67478.89,62382.31
+pr124,124,Cheapest Insertion,Node Swap,5,67478.89,66059.26
+pr124,124,Farthest Insertion,2-opt,1,64020.46,60853.13
+pr124,124,Farthest Insertion,2.5-opt,1,64020.46,60366.03
+pr124,124,Farthest Insertion,Node Shift,1,64020.46,60242.57
+pr124,124,Farthest Insertion,Node Swap,1,64020.46,63448.88
+pr124,124,Farthest Insertion,2-opt,3,63010.13,60774.10
+pr124,124,Farthest Insertion,2.5-opt,3,63010.13,60366.03
+pr124,124,Farthest Insertion,Node Shift,3,63010.13,60242.57
+pr124,124,Farthest Insertion,Node Swap,3,63010.13,62438.55
+pr124,124,Farthest Insertion,2-opt,5,63310.69,59849.30
+pr124,124,Farthest Insertion,2.5-opt,5,63310.69,59770.27
+pr124,124,Farthest Insertion,Node Shift,5,63310.69,60259.58
+pr124,124,Farthest Insertion,Node Swap,5,63310.69,62810.86
+ch130,130,Nearest Neighbour Heuristic,2-opt,1,7575.29,6626.99
+ch130,130,Nearest Neighbour Heuristic,2.5-opt,1,7575.29,6569.21
+ch130,130,Nearest Neighbour Heuristic,Node Shift,1,7575.29,6899.27
+ch130,130,Nearest Neighbour Heuristic,Node Swap,1,7575.29,7404.23
+ch130,130,Nearest Neighbour Heuristic,2-opt,3,12754.76,6578.07
+ch130,130,Nearest Neighbour Heuristic,2.5-opt,3,12754.76,6467.98
+ch130,130,Nearest Neighbour Heuristic,Node Shift,3,12754.76,7973.69
+ch130,130,Nearest Neighbour Heuristic,Node Swap,3,12754.76,8002.36
+ch130,130,Nearest Neighbour Heuristic,2-opt,5,16253.08,6587.48
+ch130,130,Nearest Neighbour Heuristic,2.5-opt,5,16253.08,6510.67
+ch130,130,Nearest Neighbour Heuristic,Node Shift,5,16253.08,8131.22
+ch130,130,Nearest Neighbour Heuristic,Node Swap,5,16253.08,9186.11
+ch130,130,Nearest Insertion,2-opt,1,7450.20,6631.08
+ch130,130,Nearest Insertion,2.5-opt,1,7450.20,6478.31
+ch130,130,Nearest Insertion,Node Shift,1,7450.20,6795.59
+ch130,130,Nearest Insertion,Node Swap,1,7450.20,7210.48
+ch130,130,Nearest Insertion,2-opt,3,7431.43,6731.69
+ch130,130,Nearest Insertion,2.5-opt,3,7431.43,6587.46
+ch130,130,Nearest Insertion,Node Shift,3,7431.43,6847.46
+ch130,130,Nearest Insertion,Node Swap,3,7431.43,7286.79
+ch130,130,Nearest Insertion,2-opt,5,7380.15,6853.70
+ch130,130,Nearest Insertion,2.5-opt,5,7380.15,6665.81
+ch130,130,Nearest Insertion,Node Shift,5,7380.15,6746.96
+ch130,130,Nearest Insertion,Node Swap,5,7380.15,7179.12
+ch130,130,Cheapest Insertion,2-opt,1,7279.21,6689.70
+ch130,130,Cheapest Insertion,2.5-opt,1,7279.21,6602.06
+ch130,130,Cheapest Insertion,Node Shift,1,7279.21,6753.04
+ch130,130,Cheapest Insertion,Node Swap,1,7279.21,6882.32
+ch130,130,Cheapest Insertion,2-opt,3,7356.54,6958.94
+ch130,130,Cheapest Insertion,2.5-opt,3,7356.54,6638.40
+ch130,130,Cheapest Insertion,Node Shift,3,7356.54,6912.23
+ch130,130,Cheapest Insertion,Node Swap,3,7356.54,7265.18
+ch130,130,Cheapest Insertion,2-opt,5,6990.79,6639.67
+ch130,130,Cheapest Insertion,2.5-opt,5,6990.79,6470.82
+ch130,130,Cheapest Insertion,Node Shift,5,6990.79,6647.64
+ch130,130,Cheapest Insertion,Node Swap,5,6990.79,6878.12
+ch130,130,Farthest Insertion,2-opt,1,6903.54,6656.12
+ch130,130,Farthest Insertion,2.5-opt,1,6903.54,6480.62
+ch130,130,Farthest Insertion,Node Shift,1,6903.54,6736.50
+ch130,130,Farthest Insertion,Node Swap,1,6903.54,6870.35
+ch130,130,Farthest Insertion,2-opt,3,7055.29,6619.14
+ch130,130,Farthest Insertion,2.5-opt,3,7055.29,6428.07
+ch130,130,Farthest Insertion,Node Shift,3,7055.29,6625.40
+ch130,130,Farthest Insertion,Node Swap,3,7055.29,7000.95
+ch130,130,Farthest Insertion,2-opt,5,7000.28,6509.49
+ch130,130,Farthest Insertion,2.5-opt,5,7000.28,6447.28
+ch130,130,Farthest Insertion,Node Shift,5,7000.28,6687.66
+ch130,130,Farthest Insertion,Node Swap,5,7000.28,6938.43
+bier127,127,Nearest Neighbour Heuristic,2-opt,1,135751.78,124973.92
+bier127,127,Nearest Neighbour Heuristic,2.5-opt,1,135751.78,124233.29
+bier127,127,Nearest Neighbour Heuristic,Node Shift,1,135751.78,123696.04
+bier127,127,Nearest Neighbour Heuristic,Node Swap,1,135751.78,128779.78
+bier127,127,Nearest Neighbour Heuristic,2-opt,3,205883.26,129228.60
+bier127,127,Nearest Neighbour Heuristic,2.5-opt,3,205883.26,123969.46
+bier127,127,Nearest Neighbour Heuristic,Node Shift,3,205883.26,143528.59
+bier127,127,Nearest Neighbour Heuristic,Node Swap,3,205883.26,149844.54
+bier127,127,Nearest Neighbour Heuristic,2-opt,5,274878.50,122100.45
+bier127,127,Nearest Neighbour Heuristic,2.5-opt,5,274878.50,119578.60
+bier127,127,Nearest Neighbour Heuristic,Node Shift,5,274878.50,141758.63
+bier127,127,Nearest Neighbour Heuristic,Node Swap,5,274878.50,161416.83
+bier127,127,Nearest Insertion,2-opt,1,145739.38,130788.72
+bier127,127,Nearest Insertion,2.5-opt,1,145739.38,127264.86
+bier127,127,Nearest Insertion,Node Shift,1,145739.38,135249.83
+bier127,127,Nearest Insertion,Node Swap,1,145739.38,140765.59
+bier127,127,Nearest Insertion,2-opt,3,138661.93,132722.88
+bier127,127,Nearest Insertion,2.5-opt,3,138661.93,128737.90
+bier127,127,Nearest Insertion,Node Shift,3,138661.93,128226.80
+bier127,127,Nearest Insertion,Node Swap,3,138661.93,134259.71
+bier127,127,Nearest Insertion,2-opt,5,141479.35,131477.88
+bier127,127,Nearest Insertion,2.5-opt,5,141479.35,128763.95
+bier127,127,Nearest Insertion,Node Shift,5,141479.35,134924.42
+bier127,127,Nearest Insertion,Node Swap,5,141479.35,139683.14
+bier127,127,Cheapest Insertion,2-opt,1,140690.94,135699.50
+bier127,127,Cheapest Insertion,2.5-opt,1,140690.94,132841.20
+bier127,127,Cheapest Insertion,Node Shift,1,140690.94,133193.91
+bier127,127,Cheapest Insertion,Node Swap,1,140690.94,138983.58
+bier127,127,Cheapest Insertion,2-opt,3,139457.57,135421.75
+bier127,127,Cheapest Insertion,2.5-opt,3,139457.57,132909.81
+bier127,127,Cheapest Insertion,Node Shift,3,139457.57,132988.62
+bier127,127,Cheapest Insertion,Node Swap,3,139457.57,137504.45
+bier127,127,Cheapest Insertion,2-opt,5,139124.61,136586.84
+bier127,127,Cheapest Insertion,2.5-opt,5,139124.61,134780.47
+bier127,127,Cheapest Insertion,Node Shift,5,139124.61,133994.50
+bier127,127,Cheapest Insertion,Node Swap,5,139124.61,137045.68
+bier127,127,Farthest Insertion,2-opt,1,133539.58,126076.65
+bier127,127,Farthest Insertion,2.5-opt,1,133539.58,125341.74
+bier127,127,Farthest Insertion,Node Shift,1,133539.58,128343.05
+bier127,127,Farthest Insertion,Node Swap,1,133539.58,132105.10
+bier127,127,Farthest Insertion,2-opt,3,132435.28,126017.37
+bier127,127,Farthest Insertion,2.5-opt,3,132435.28,125341.74
+bier127,127,Farthest Insertion,Node Shift,3,132435.28,128343.05
+bier127,127,Farthest Insertion,Node Swap,3,132435.28,132045.82
+bier127,127,Farthest Insertion,2-opt,5,132876.02,128802.04
+bier127,127,Farthest Insertion,2.5-opt,5,132876.02,128688.58
+bier127,127,Farthest Insertion,Node Shift,5,132876.02,128323.41
+bier127,127,Farthest Insertion,Node Swap,5,132876.02,129466.49
+pr144,144,Nearest Neighbour Heuristic,2-opt,1,61650.72,61243.80
+pr144,144,Nearest Neighbour Heuristic,2.5-opt,1,61650.72,60992.14
+pr144,144,Nearest Neighbour Heuristic,Node Shift,1,61650.72,61012.86
+pr144,144,Nearest Neighbour Heuristic,Node Swap,1,61650.72,61419.92
+pr144,144,Nearest Neighbour Heuristic,2-opt,3,128848.76,61393.08
+pr144,144,Nearest Neighbour Heuristic,2.5-opt,3,128848.76,61308.22
+pr144,144,Nearest Neighbour Heuristic,Node Shift,3,128848.76,76742.37
+pr144,144,Nearest Neighbour Heuristic,Node Swap,3,128848.76,84357.19
+pr144,144,Nearest Neighbour Heuristic,2-opt,5,201883.19,61856.53
+pr144,144,Nearest Neighbour Heuristic,2.5-opt,5,201883.19,61516.03
+pr144,144,Nearest Neighbour Heuristic,Node Shift,5,201883.19,95937.76
+pr144,144,Nearest Neighbour Heuristic,Node Swap,5,201883.19,114964.79
+pr144,144,Nearest Insertion,2-opt,1,73615.10,59679.99
+pr144,144,Nearest Insertion,2.5-opt,1,73615.10,59459.41
+pr144,144,Nearest Insertion,Node Shift,1,73615.10,72106.74
+pr144,144,Nearest Insertion,Node Swap,1,73615.10,72589.24
+pr144,144,Nearest Insertion,2-opt,3,75689.31,60401.36
+pr144,144,Nearest Insertion,2.5-opt,3,75689.31,60214.34
+pr144,144,Nearest Insertion,Node Shift,3,75689.31,71210.28
+pr144,144,Nearest Insertion,Node Swap,3,75689.31,75318.04
+pr144,144,Nearest Insertion,2-opt,5,71620.24,60439.48
+pr144,144,Nearest Insertion,2.5-opt,5,71620.24,60112.86
+pr144,144,Nearest Insertion,Node Shift,5,71620.24,70821.76
+pr144,144,Nearest Insertion,Node Swap,5,71620.24,71003.30
+pr144,144,Cheapest Insertion,2-opt,1,73033.13,59974.20
+pr144,144,Cheapest Insertion,2.5-opt,1,73033.13,59527.00
+pr144,144,Cheapest Insertion,Node Shift,1,73033.13,72062.79
+pr144,144,Cheapest Insertion,Node Swap,1,73033.13,72562.86
+pr144,144,Cheapest Insertion,2-opt,3,72229.17,61622.10
+pr144,144,Cheapest Insertion,2.5-opt,3,72229.17,61555.00
+pr144,144,Cheapest Insertion,Node Shift,3,72229.17,70080.50
+pr144,144,Cheapest Insertion,Node Swap,3,72229.17,71204.19
+pr144,144,Cheapest Insertion,2-opt,5,67282.65,61639.86
+pr144,144,Cheapest Insertion,2.5-opt,5,67282.65,61555.00
+pr144,144,Cheapest Insertion,Node Shift,5,67282.65,65831.45
+pr144,144,Cheapest Insertion,Node Swap,5,67282.65,66968.80
+pr144,144,Farthest Insertion,2-opt,1,60828.98,60340.87
+pr144,144,Farthest Insertion,2.5-opt,1,60828.98,60266.30
+pr144,144,Farthest Insertion,Node Shift,1,60828.98,60310.25
+pr144,144,Farthest Insertion,Node Swap,1,60828.98,60351.47
+pr144,144,Farthest Insertion,2-opt,3,60776.52,60427.24
+pr144,144,Farthest Insertion,2.5-opt,3,60776.52,60308.19
+pr144,144,Farthest Insertion,Node Shift,3,60776.52,60308.19
+pr144,144,Farthest Insertion,Node Swap,3,60776.52,60427.24
+pr144,144,Farthest Insertion,2-opt,5,60782.76,60433.48
+pr144,144,Farthest Insertion,2.5-opt,5,60782.76,60266.30
+pr144,144,Farthest Insertion,Node Shift,5,60782.76,60266.30
+pr144,144,Farthest Insertion,Node Swap,5,60782.76,60433.48
+ch150,150,Nearest Neighbour Heuristic,2-opt,1,8331.44,7020.27
+ch150,150,Nearest Neighbour Heuristic,2.5-opt,1,8331.44,6771.17
+ch150,150,Nearest Neighbour Heuristic,Node Shift,1,8331.44,7666.73
+ch150,150,Nearest Neighbour Heuristic,Node Swap,1,8331.44,8201.36
+ch150,150,Nearest Neighbour Heuristic,2-opt,3,12751.32,7122.50
+ch150,150,Nearest Neighbour Heuristic,2.5-opt,3,12751.32,6791.86
+ch150,150,Nearest Neighbour Heuristic,Node Shift,3,12751.32,8027.29
+ch150,150,Nearest Neighbour Heuristic,Node Swap,3,12751.32,9618.95
+ch150,150,Nearest Neighbour Heuristic,2-opt,5,16935.75,7251.41
+ch150,150,Nearest Neighbour Heuristic,2.5-opt,5,16935.75,6838.48
+ch150,150,Nearest Neighbour Heuristic,Node Shift,5,16935.75,8240.76
+ch150,150,Nearest Neighbour Heuristic,Node Swap,5,16935.75,9309.88
+ch150,150,Nearest Insertion,2-opt,1,7916.71,7601.15
+ch150,150,Nearest Insertion,2.5-opt,1,7916.71,7146.38
+ch150,150,Nearest Insertion,Node Shift,1,7916.71,7233.84
+ch150,150,Nearest Insertion,Node Swap,1,7916.71,7761.83
+ch150,150,Nearest Insertion,2-opt,3,8147.62,7266.37
+ch150,150,Nearest Insertion,2.5-opt,3,8147.62,7001.69
+ch150,150,Nearest Insertion,Node Shift,3,8147.62,7427.23
+ch150,150,Nearest Insertion,Node Swap,3,8147.62,7962.17
+ch150,150,Nearest Insertion,2-opt,5,7871.37,7385.19
+ch150,150,Nearest Insertion,2.5-opt,5,7871.37,7309.12
+ch150,150,Nearest Insertion,Node Shift,5,7871.37,7377.64
+ch150,150,Nearest Insertion,Node Swap,5,7871.37,7707.79
+ch150,150,Cheapest Insertion,2-opt,1,7994.29,7289.01
+ch150,150,Cheapest Insertion,2.5-opt,1,7994.29,6872.35
+ch150,150,Cheapest Insertion,Node Shift,1,7994.29,7016.09
+ch150,150,Cheapest Insertion,Node Swap,1,7994.29,7696.01
+ch150,150,Cheapest Insertion,2-opt,3,7744.34,7404.77
+ch150,150,Cheapest Insertion,2.5-opt,3,7744.34,7146.16
+ch150,150,Cheapest Insertion,Node Shift,3,7744.34,7306.37
+ch150,150,Cheapest Insertion,Node Swap,3,7744.34,7615.61
+ch150,150,Cheapest Insertion,2-opt,5,8145.79,7261.33
+ch150,150,Cheapest Insertion,2.5-opt,5,8145.79,6964.40
+ch150,150,Cheapest Insertion,Node Shift,5,8145.79,6971.53
+ch150,150,Cheapest Insertion,Node Swap,5,8145.79,8010.42
+ch150,150,Farthest Insertion,2-opt,1,7547.92,7089.85
+ch150,150,Farthest Insertion,2.5-opt,1,7547.92,6964.67
+ch150,150,Farthest Insertion,Node Shift,1,7547.92,7065.73
+ch150,150,Farthest Insertion,Node Swap,1,7547.92,7388.59
+ch150,150,Farthest Insertion,2-opt,3,7598.03,7388.20
+ch150,150,Farthest Insertion,2.5-opt,3,7598.03,7030.27
+ch150,150,Farthest Insertion,Node Shift,3,7598.03,7030.27
+ch150,150,Farthest Insertion,Node Swap,3,7598.03,7388.20
+ch150,150,Farthest Insertion,2-opt,5,7487.70,7142.49
+ch150,150,Farthest Insertion,2.5-opt,5,7487.70,6792.16
+ch150,150,Farthest Insertion,Node Shift,5,7487.70,6884.74
+ch150,150,Farthest Insertion,Node Swap,5,7487.70,7332.76
+rat195,195,Nearest Neighbour Heuristic,2-opt,1,2724.10,2449.74
+rat195,195,Nearest Neighbour Heuristic,2.5-opt,1,2724.10,2389.29
+rat195,195,Nearest Neighbour Heuristic,Node Shift,1,2724.10,2571.41
+rat195,195,Nearest Neighbour Heuristic,Node Swap,1,2724.10,2677.51
+rat195,195,Nearest Neighbour Heuristic,2-opt,3,4319.76,2623.03
+rat195,195,Nearest Neighbour Heuristic,2.5-opt,3,4319.76,2504.24
+rat195,195,Nearest Neighbour Heuristic,Node Shift,3,4319.76,2750.13
+rat195,195,Nearest Neighbour Heuristic,Node Swap,3,4319.76,3214.43
+rat195,195,Nearest Neighbour Heuristic,2-opt,5,5684.94,2653.84
+rat195,195,Nearest Neighbour Heuristic,2.5-opt,5,5684.94,2540.47
+rat195,195,Nearest Neighbour Heuristic,Node Shift,5,5684.94,3024.77
+rat195,195,Nearest Neighbour Heuristic,Node Swap,5,5684.94,3571.04
+rat195,195,Nearest Insertion,2-opt,1,2953.24,2537.63
+rat195,195,Nearest Insertion,2.5-opt,1,2953.24,2459.85
+rat195,195,Nearest Insertion,Node Shift,1,2953.24,2508.43
+rat195,195,Nearest Insertion,Node Swap,1,2953.24,2731.22
+rat195,195,Nearest Insertion,2-opt,3,2991.63,2614.10
+rat195,195,Nearest Insertion,2.5-opt,3,2991.63,2518.41
+rat195,195,Nearest Insertion,Node Shift,3,2991.63,2489.43
+rat195,195,Nearest Insertion,Node Swap,3,2991.63,2787.72
+rat195,195,Nearest Insertion,2-opt,5,2920.82,2576.64
+rat195,195,Nearest Insertion,2.5-opt,5,2920.82,2470.28
+rat195,195,Nearest Insertion,Node Shift,5,2920.82,2532.86
+rat195,195,Nearest Insertion,Node Swap,5,2920.82,2761.26
+rat195,195,Cheapest Insertion,2-opt,1,2825.54,2568.70
+rat195,195,Cheapest Insertion,2.5-opt,1,2825.54,2475.14
+rat195,195,Cheapest Insertion,Node Shift,1,2825.54,2515.33
+rat195,195,Cheapest Insertion,Node Swap,1,2825.54,2705.38
+rat195,195,Cheapest Insertion,2-opt,3,2802.15,2642.26
+rat195,195,Cheapest Insertion,2.5-opt,3,2802.15,2519.28
+rat195,195,Cheapest Insertion,Node Shift,3,2802.15,2541.85
+rat195,195,Cheapest Insertion,Node Swap,3,2802.15,2651.62
+rat195,195,Cheapest Insertion,2-opt,5,2867.55,2596.06
+rat195,195,Cheapest Insertion,2.5-opt,5,2867.55,2444.95
+rat195,195,Cheapest Insertion,Node Shift,5,2867.55,2534.10
+rat195,195,Cheapest Insertion,Node Swap,5,2867.55,2800.00
+rat195,195,Farthest Insertion,2-opt,1,2813.49,2672.66
+rat195,195,Farthest Insertion,2.5-opt,1,2813.49,2557.21
+rat195,195,Farthest Insertion,Node Shift,1,2813.49,2581.69
+rat195,195,Farthest Insertion,Node Swap,1,2813.49,2757.97
+rat195,195,Farthest Insertion,2-opt,3,2822.42,2701.06
+rat195,195,Farthest Insertion,2.5-opt,3,2822.42,2553.95
+rat195,195,Farthest Insertion,Node Shift,3,2822.42,2590.74
+rat195,195,Farthest Insertion,Node Swap,3,2822.42,2767.86
+rat195,195,Farthest Insertion,2-opt,5,2811.40,2655.50
+rat195,195,Farthest Insertion,2.5-opt,5,2811.40,2494.72
+rat195,195,Farthest Insertion,Node Shift,5,2811.40,2573.23
+rat195,195,Farthest Insertion,Node Swap,5,2811.40,2719.44
+a280,280,Nearest Neighbour Heuristic,2-opt,1,3243.00,2842.23
+a280,280,Nearest Neighbour Heuristic,2.5-opt,1,3243.00,2772.45
+a280,280,Nearest Neighbour Heuristic,Node Shift,1,3243.00,3023.28
+a280,280,Nearest Neighbour Heuristic,Node Swap,1,3243.00,3133.85
+a280,280,Nearest Neighbour Heuristic,2-opt,3,4967.17,2966.36
+a280,280,Nearest Neighbour Heuristic,2.5-opt,3,4967.17,2871.74
+a280,280,Nearest Neighbour Heuristic,Node Shift,3,4967.17,3201.25
+a280,280,Nearest Neighbour Heuristic,Node Swap,3,4967.17,3523.84
+a280,280,Nearest Neighbour Heuristic,2-opt,5,6917.22,2932.15
+a280,280,Nearest Neighbour Heuristic,2.5-opt,5,6917.22,2783.96
+a280,280,Nearest Neighbour Heuristic,Node Shift,5,6917.22,3284.14
+a280,280,Nearest Neighbour Heuristic,Node Swap,5,6917.22,4302.42
+a280,280,Nearest Insertion,2-opt,1,2984.00,2833.93
+a280,280,Nearest Insertion,2.5-opt,1,2984.00,2753.85
+a280,280,Nearest Insertion,Node Shift,1,2984.00,2840.62
+a280,280,Nearest Insertion,Node Swap,1,2984.00,2928.87
+a280,280,Nearest Insertion,2-opt,3,3074.59,2979.27
+a280,280,Nearest Insertion,2.5-opt,3,3074.59,2818.87
+a280,280,Nearest Insertion,Node Shift,3,3074.59,2864.16
+a280,280,Nearest Insertion,Node Swap,3,3074.59,3059.25
+a280,280,Nearest Insertion,2-opt,5,3158.32,2918.08
+a280,280,Nearest Insertion,2.5-opt,5,3158.32,2857.96
+a280,280,Nearest Insertion,Node Shift,5,3158.32,2911.66
+a280,280,Nearest Insertion,Node Swap,5,3158.32,3114.23
+a280,280,Cheapest Insertion,2-opt,1,3137.27,2849.37
+a280,280,Cheapest Insertion,2.5-opt,1,3137.27,2770.41
+a280,280,Cheapest Insertion,Node Shift,1,3137.27,2840.64
+a280,280,Cheapest Insertion,Node Swap,1,3137.27,3057.89
+a280,280,Cheapest Insertion,2-opt,3,2960.88,2827.47
+a280,280,Cheapest Insertion,2.5-opt,3,2960.88,2760.54
+a280,280,Cheapest Insertion,Node Shift,3,2960.88,2762.83
+a280,280,Cheapest Insertion,Node Swap,3,2960.88,2904.91
+a280,280,Cheapest Insertion,2-opt,5,2981.17,2863.65
+a280,280,Cheapest Insertion,2.5-opt,5,2981.17,2795.08
+a280,280,Cheapest Insertion,Node Shift,5,2981.17,2804.90
+a280,280,Cheapest Insertion,Node Swap,5,2981.17,2931.78
+a280,280,Farthest Insertion,2-opt,1,2988.84,2798.88
+a280,280,Farthest Insertion,2.5-opt,1,2988.84,2662.34
+a280,280,Farthest Insertion,Node Shift,1,2988.84,2803.25
+a280,280,Farthest Insertion,Node Swap,1,2988.84,2951.12
+a280,280,Farthest Insertion,2-opt,3,2987.92,2788.27
+a280,280,Farthest Insertion,2.5-opt,3,2987.92,2663.15
+a280,280,Farthest Insertion,Node Shift,3,2987.92,2766.81
+a280,280,Farthest Insertion,Node Swap,3,2987.92,2945.08
+a280,280,Farthest Insertion,2-opt,5,2924.63,2737.22
+a280,280,Farthest Insertion,2.5-opt,5,2924.63,2673.42
+a280,280,Farthest Insertion,Node Shift,5,2924.63,2750.55
+a280,280,Farthest Insertion,Node Swap,5,2924.63,2879.59
+lin318,318,Nearest Neighbour Heuristic,2-opt,1,54033.58,45318.99
+lin318,318,Nearest Neighbour Heuristic,2.5-opt,1,54033.58,44589.70
+lin318,318,Nearest Neighbour Heuristic,Node Shift,1,54033.58,49516.81
+lin318,318,Nearest Neighbour Heuristic,Node Swap,1,54033.58,53239.35
+lin318,318,Nearest Neighbour Heuristic,2-opt,3,90706.60,47097.34
+lin318,318,Nearest Neighbour Heuristic,2.5-opt,3,90706.60,45802.97
+lin318,318,Nearest Neighbour Heuristic,Node Shift,3,90706.60,53053.67
+lin318,318,Nearest Neighbour Heuristic,Node Swap,3,90706.60,60435.58
+lin318,318,Nearest Neighbour Heuristic,2-opt,5,118388.81,48333.76
+lin318,318,Nearest Neighbour Heuristic,2.5-opt,5,118388.81,46411.96
+lin318,318,Nearest Neighbour Heuristic,Node Shift,5,118388.81,60148.97
+lin318,318,Nearest Neighbour Heuristic,Node Swap,5,118388.81,70589.35
+lin318,318,Nearest Insertion,2-opt,1,52299.12,46271.70
+lin318,318,Nearest Insertion,2.5-opt,1,52299.12,44285.63
+lin318,318,Nearest Insertion,Node Shift,1,52299.12,46525.55
+lin318,318,Nearest Insertion,Node Swap,1,52299.12,50406.00
+lin318,318,Nearest Insertion,2-opt,3,52295.34,47504.37
+lin318,318,Nearest Insertion,2.5-opt,3,52295.34,45192.31
+lin318,318,Nearest Insertion,Node Shift,3,52295.34,47158.04
+lin318,318,Nearest Insertion,Node Swap,3,52295.34,51113.69
+lin318,318,Nearest Insertion,2-opt,5,51188.27,46568.32
+lin318,318,Nearest Insertion,2.5-opt,5,51188.27,45521.57
+lin318,318,Nearest Insertion,Node Shift,5,51188.27,46518.45
+lin318,318,Nearest Insertion,Node Swap,5,51188.27,49337.43
+lin318,318,Cheapest Insertion,2-opt,1,49454.81,46053.06
+lin318,318,Cheapest Insertion,2.5-opt,1,49454.81,45424.56
+lin318,318,Cheapest Insertion,Node Shift,1,49454.81,46301.95
+lin318,318,Cheapest Insertion,Node Swap,1,49454.81,48321.17
+lin318,318,Cheapest Insertion,2-opt,3,50116.85,45423.22
+lin318,318,Cheapest Insertion,2.5-opt,3,50116.85,44492.39
+lin318,318,Cheapest Insertion,Node Shift,3,50116.85,46088.06
+lin318,318,Cheapest Insertion,Node Swap,3,50116.85,47767.95
+lin318,318,Cheapest Insertion,2-opt,5,48697.45,46237.43
+lin318,318,Cheapest Insertion,2.5-opt,5,48697.45,44933.36
+lin318,318,Cheapest Insertion,Node Shift,5,48697.45,45195.79
+lin318,318,Cheapest Insertion,Node Swap,5,48697.45,47098.57
+lin318,318,Farthest Insertion,2-opt,1,50923.54,47135.99
+lin318,318,Farthest Insertion,2.5-opt,1,50923.54,45864.44
+lin318,318,Farthest Insertion,Node Shift,1,50923.54,47564.58
+lin318,318,Farthest Insertion,Node Swap,1,50923.54,49475.80
+lin318,318,Farthest Insertion,2-opt,3,51131.82,47070.91
+lin318,318,Farthest Insertion,2.5-opt,3,51131.82,46052.96
+lin318,318,Farthest Insertion,Node Shift,3,51131.82,48470.46
+lin318,318,Farthest Insertion,Node Swap,3,51131.82,50112.03
+lin318,318,Farthest Insertion,2-opt,5,50423.61,46770.90
+lin318,318,Farthest Insertion,2.5-opt,5,50423.61,45195.47
+lin318,318,Farthest Insertion,Node Shift,5,50423.61,47166.03
+lin318,318,Farthest Insertion,Node Swap,5,50423.61,49106.53

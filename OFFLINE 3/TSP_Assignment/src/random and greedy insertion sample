@@ -1,0 +1,147 @@
+
+    /**
+     * Random Insertion Heuristic
+     * Workflow:
+     * 1. Start with city 0 as the initial tour.
+     * 2. Randomly select an unvisited city.
+     * 3. Insert the city into the position that minimizes the increase in tour length.
+     * 4. Repeat until all cities are visited, then close the tour.
+     */
+    public List<Integer> randomInsertionTour() {
+        List<Integer> tour = new ArrayList<>();
+        tour.add(0); // Start with city 0
+        boolean[] visited = new boolean[graph.getNumCities()];
+        visited[0] = true;
+
+        Random random = new Random();
+
+        while (tour.size() < graph.getNumCities()) {
+            // Pick a random unvisited city
+            int randomCity;
+            do {
+                randomCity = random.nextInt(graph.getNumCities());
+            } while (visited[randomCity]);
+
+            // Insert the random city into the best position in the tour
+            int bestPosition = findBestInsertionPosition(tour, randomCity);
+            tour.add(bestPosition, randomCity);
+            visited[randomCity] = true;
+        }
+
+        tour.add(tour.get(0)); // Close the tour
+        return tour;
+    }
+    /**
+     * Greedy Heuristic for TSP
+     * Workflow:
+     * 1. Collect all edges from the graph and sort them in ascending order by weight.
+     * 2. Iteratively add edges to the partial tour if:
+     *    - Adding the edge does not result in any vertex having a degree > 2.
+     *    - Adding the edge does not form a cycle unless it completes the tour.
+     * 3. Continue until a valid tour is formed.
+     *
+     * @return Constructed tour as a list of city indices.
+     */
+    public List<Integer> greedyHeuristic() {
+        int numCities = graph.getNumCities();
+        List<int[]> edges = new ArrayList<>();
+        List<int[]> tourEdges = new ArrayList<>();
+        int[] degree = new int[numCities];
+        int[] parent = new int[numCities];
+
+        // Initialize parent array for cycle detection
+        for (int i = 0; i < numCities; i++) {
+            parent[i] = i;
+        }
+
+        // Step 1: Collect all edges and sort them by weight
+        for (int i = 0; i < numCities; i++) {
+            for (int j = i + 1; j < numCities; j++) {
+                edges.add(new int[]{i, j, (int) graph.getDistance(i, j)});
+            }
+        }
+        edges.sort(Comparator.comparingInt(e -> e[2]));
+
+        // Step 2: Iteratively add edges to the partial tour
+        for (int[] edge : edges) {
+            int cityA = edge[0];
+            int cityB = edge[1];
+
+            // Check degree constraint (no vertex degree > 2)
+            if (degree[cityA] < 2 && degree[cityB] < 2) {
+                // Check cycle constraint (only complete the tour as the final step)
+                if (find(cityA, parent) == find(cityB, parent) && tourEdges.size() < numCities - 1) {
+                    continue; // Skip if it forms a cycle prematurely
+                }
+
+                // Add the edge to the tour
+                tourEdges.add(new int[]{cityA, cityB});
+                degree[cityA]++;
+                degree[cityB]++;
+                union(cityA, cityB, parent);
+
+                // Stop once we have a complete tour
+                if (tourEdges.size() == numCities) {
+                    break;
+                }
+            }
+        }
+
+        // Step 3: Build the tour from the edges
+        return buildTourFromEdges(tourEdges, numCities);
+    }
+
+    /**
+     * Find operation for cycle detection (with path compression).
+     * @param city The city to find the root for.
+     * @param parent The parent array representing connected components.
+     * @return The root of the city.
+     */
+    private int find(int city, int[] parent) {
+        if (parent[city] != city) {
+            parent[city] = find(parent[city], parent);
+        }
+        return parent[city];
+    }
+
+    /**
+     * Union operation for cycle detection.
+     * @param cityA First city.
+     * @param cityB Second city.
+     * @param parent The parent array representing connected components.
+     */
+    private void union(int cityA, int cityB, int[] parent) {
+        int rootA = find(cityA, parent);
+        int rootB = find(cityB, parent);
+        parent[rootB] = rootA;
+    }
+
+    /**
+     * Utility Method: Build a tour from a list of edges.
+     * @param edges List of edges representing the tour.
+     * @param numCities Total number of cities.
+     * @return Tour as a list of city indices.
+     */
+    private List<Integer> buildTourFromEdges(List<int[]> edges, int numCities) {
+        List<Integer> tour = new ArrayList<>();
+        boolean[] visited = new boolean[numCities];
+        int currentCity = edges.get(0)[0];
+
+        while (tour.size() < numCities) {
+            tour.add(currentCity);
+            visited[currentCity] = true;
+
+            for (int[] edge : edges) {
+                if (edge[0] == currentCity && !visited[edge[1]]) {
+                    currentCity = edge[1];
+                    break;
+                } else if (edge[1] == currentCity && !visited[edge[0]]) {
+                    currentCity = edge[0];
+                    break;
+                }
+            }
+        }
+
+        tour.add(tour.get(0)); // Close the cycle
+        return tour;
+    }

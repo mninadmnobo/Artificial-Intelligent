@@ -1,0 +1,10 @@
+Summary:
+Player 1 Win Ratio: 43.00%
+Player 2 Win Ratio: 51.00%
+Draw Ratio: 6.00%
+
+Heuristic Win Ratios:
+Heuristic 1 Win Ratio: 14.00%
+Heuristic 2 Win Ratio: 25.00%
+Heuristic 3 Win Ratio: 27.00%
+Heuristic 4 Win Ratio: 28.00%

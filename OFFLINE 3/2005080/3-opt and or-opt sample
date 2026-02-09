@@ -1,0 +1,156 @@
+
+    /**
+     * Perform a 3-opt swap by reconnecting three segments of the tour.
+     * Tries all possible reconnection strategies and applies the best one.
+     * @param tour Tour represented as a list of city indices.
+     * @param i First breakpoint index.
+     * @param j Second breakpoint index.
+     * @param k Third breakpoint index.
+     * @return True if the tour was improved, false otherwise.
+     */
+    private boolean performThreeOpt(List<Integer> tour, int i, int j, int k) {
+        // Calculate the original distance of the current tour
+        double originalDistance = calculateTourDistance(tour);
+
+        // Divide the tour into four segments based on the breakpoints i, j, and k
+        List<Integer> segment1 = new ArrayList<>(tour.subList(0, i)); // Segment before i
+        List<Integer> segment2 = new ArrayList<>(tour.subList(i, j)); // Segment between i and j
+        List<Integer> segment3 = new ArrayList<>(tour.subList(j, k)); // Segment between j and k
+        List<Integer> segment4 = new ArrayList<>(tour.subList(k, tour.size())); // Segment after k
+
+        // Generate all possible reconnection strategies for the three segments
+        List<List<Integer>> reconnections = new ArrayList<>();
+        reconnections.add(concatenate(segment1, segment2, segment3, segment4)); // Original order
+        reconnections.add(concatenate(segment1, reverse(segment2), segment3, segment4)); // Reverse segment2
+        reconnections.add(concatenate(segment1, segment2, reverse(segment3), segment4)); // Reverse segment3
+        reconnections.add(concatenate(segment1, reverse(segment2), reverse(segment3), segment4)); // Reverse segment2 and segment3
+        reconnections.add(concatenate(segment1, reverse(segment3), reverse(segment2), segment4)); // Reverse segment3 and segment2
+        reconnections.add(concatenate(segment1, reverse(segment3), segment2, segment4)); // Reverse segment3 only
+        reconnections.add(concatenate(segment1, segment3, reverse(segment2), segment4)); // Reverse segment2 only
+
+        // Find the best reconnection strategy by comparing distances
+        List<Integer> bestTour = new ArrayList<>(tour); // Initialize best tour as the current tour
+        double bestDistance = originalDistance;
+
+        // Evaluate each reconnection
+        for (List<Integer> newTour : reconnections) {
+            double newDistance = calculateTourDistance(newTour);
+            if (newDistance < bestDistance) {
+                // Update the best tour and distance if an improvement is found
+                bestTour = newTour;
+                bestDistance = newDistance;
+            }
+        }
+
+        // If an improvement was found, update the original tour and return true
+        if (bestDistance < originalDistance) {
+            tour.clear();
+            tour.addAll(bestTour);
+            return true;
+        }
+        return false; // No improvement found
+    }
+
+    /**
+     * Reverse a list of cities (helper method).
+     * @param segment Segment of the tour to reverse.
+     * @return A new list with the elements in reversed order.
+     */
+    private List<Integer> reverse(List<Integer> segment) {
+        List<Integer> reversed = new ArrayList<>(segment); // Create a copy of the segment
+        Collections.reverse(reversed); // Reverse the copy
+        return reversed;
+    }
+
+    /**
+     * Concatenate multiple segments into a single tour.
+     * @param segments Segments to concatenate (varargs).
+     * @return A single list containing all the concatenated segments.
+     */
+    @SafeVarargs // Suppress unchecked warnings for varargs
+    private List<Integer> concatenate(List<Integer>... segments) {
+        List<Integer> concatenated = new ArrayList<>();
+        for (List<Integer> segment : segments) {
+            concatenated.addAll(segment); // Add all elements from each segment
+        }
+        return concatenated;
+    }
+
+    /**
+     * 3-opt Optimization
+     * Iteratively improves the tour by applying 3-opt swaps.
+     * Removes three edges and reconnects the paths in all possible configurations to reduce tour length.
+     * The process continues until no further improvement is found.
+     * @param tour Initial tour to be improved.
+     * @return Improved tour after applying 3-opt optimization.
+     */
+    public List<Integer> optimizeTourWithThreeOpt(List<Integer> tour) {
+        boolean improvement = true;
+
+        // Continue optimizing until no improvement is found
+        while (improvement) {
+            improvement = false;
+
+            // Iterate through all combinations of three breakpoints (i, j, k)
+            for (int i = 1; i < tour.size() - 3; i++) {
+                for (int j = i + 1; j < tour.size() - 2; j++) {
+                    for (int k = j + 1; k < tour.size() - 1; k++) {
+                        // Try all possible 3-opt reconnections and choose the best one
+                        if (performThreeOpt(tour, i, j, k)) {
+                            improvement = true; // Mark as improved if a better tour is found
+                        }
+                    }
+                }
+            }
+        }
+        return tour; // Return the optimized tour
+    }
+
+    /**
+     * Or-opt Optimization
+     * Relocates subsequences of 1, 2, or 3 consecutive cities to a different position in the tour.
+     * @param tour Initial tour to be improved.
+     * @return Improved tour.
+     */
+    public List<Integer> optimizeTourWithOrOpt(List<Integer> tour) {
+        boolean improvement = true;
+
+        while (improvement) {
+            improvement = false;
+            double currentDistance = calculateTourDistance(tour);
+
+            for (int subsequenceLength = 1; subsequenceLength <= 3; subsequenceLength++) {
+                for (int i = 1; i < tour.size() - subsequenceLength; i++) {
+                    // Extract the subsequence
+                    List<Integer> subsequence = new ArrayList<>(tour.subList(i, i + subsequenceLength));
+
+                    for (int j = 1; j <= tour.size() - subsequenceLength; j++) {
+                        if (j >= i && j < i + subsequenceLength) continue; // Skip invalid positions
+
+                        // Temporarily remove the subsequence and reinsert at the new position
+                        tour.subList(i, i + subsequenceLength).clear();
+                        tour.addAll(j, subsequence);
+
+                        double newDistance = calculateTourDistance(tour);
+
+                        if (newDistance < currentDistance) {
+                            currentDistance = newDistance; // Update current distance
+                            improvement = true;
+                            i = Math.min(i, j); // Reset i to account for shifted indices
+                            break; // Break to recheck after improvement
+                        } else {
+                            // Undo the change if no improvement
+                            tour.subList(j, j + subsequenceLength).clear();
+                            tour.addAll(i, subsequence);
+                        }
+                    }
+
+                    if (improvement) break; // Restart loop after improvement
+                }
+
+                if (improvement) break; // Restart loop for a new subsequence length
+            }
+        }
+
+        return tour;
+    }
